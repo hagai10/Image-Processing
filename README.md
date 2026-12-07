@@ -8,7 +8,7 @@ Filters: grayscale, mirror, negative, sepia, lighter, darker, contrast, color sh
 
 ## Credits
 
-Team project. Most of the code was written by Yossi Biton ([Yosi7708](https://github.com/Yosi7708)), with a small part by Mordechai David.
+Team project. Most of the code was written by Yosi Biton ([Yosi7708](https://github.com/Yosi7708)), with a small part by Mordechai David.
 
 My part:
 - Color shift left/right filters (the pixel loops in `Actions.java`)
