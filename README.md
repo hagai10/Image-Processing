@@ -1,8 +1,8 @@
 # Image Processing
 
-Java desktop app (Swing) for applying filters to an image. Second year project, 2022.
+Java desktop app (Swing) for applying filters to an image. Second-year project, 2022.
 
-You enter a Facebook profile name, the app opens it with Selenium, takes the profile picture and shows it next to an edited copy. Then you can apply filters on the copy.
+You enter a Facebook profile name, the app opens it with Selenium, takes the profile picture and shows it next to an edited copy. Then you can apply filters to the copy.
 
 Filters: grayscale, mirror, negative, sepia, lighter, darker, contrast, color shift left/right, eliminate red.
 
